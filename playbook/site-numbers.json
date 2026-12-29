@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-19",
+ "generated": "2026-12-29",
  "domain": "https://nickstrom5.github.io/mississippi-eats",
  "restaurants": 7362,
  "places_incl_hidden": 8091,
@@ -63,332 +63,332 @@
  "noindex_pages": [],
  "web_app_data_bytes": {
   "data/core.json": {
-   "raw": 558231,
-   "gzip": 129851
+   "raw": 595076,
+   "gzip": 140534
   },
   "data/detail-adams-county.json": {
-   "raw": 11448,
-   "gzip": 1956
+   "raw": 13560,
+   "gzip": 2243
   },
   "data/detail-alcorn-county.json": {
-   "raw": 9559,
-   "gzip": 1777
+   "raw": 11159,
+   "gzip": 2012
   },
   "data/detail-amite-county.json": {
-   "raw": 1405,
-   "gzip": 403
-  },
-  "data/detail-attala-county.json": {
-   "raw": 4197,
-   "gzip": 825
-  },
-  "data/detail-benton-county.json": {
-   "raw": 606,
-   "gzip": 259
-  },
-  "data/detail-bolivar-county.json": {
-   "raw": 10548,
-   "gzip": 1896
-  },
-  "data/detail-calhoun-county.json": {
-   "raw": 2374,
-   "gzip": 572
-  },
-  "data/detail-carroll-county.json": {
-   "raw": 549,
-   "gzip": 240
-  },
-  "data/detail-chickasaw-county.json": {
-   "raw": 3614,
-   "gzip": 772
-  },
-  "data/detail-choctaw-county.json": {
-   "raw": 918,
-   "gzip": 364
-  },
-  "data/detail-claiborne-county.json": {
-   "raw": 1410,
-   "gzip": 457
-  },
-  "data/detail-clarke-county.json": {
-   "raw": 2663,
-   "gzip": 624
-  },
-  "data/detail-clay-county.json": {
-   "raw": 4268,
-   "gzip": 1057
-  },
-  "data/detail-coahoma-county.json": {
-   "raw": 5921,
-   "gzip": 1272
-  },
-  "data/detail-copiah-county.json": {
-   "raw": 7712,
-   "gzip": 1369
-  },
-  "data/detail-covington-county.json": {
-   "raw": 5547,
-   "gzip": 987
-  },
-  "data/detail-desoto-county.json": {
-   "raw": 64414,
-   "gzip": 9473
-  },
-  "data/detail-forrest-county.json": {
-   "raw": 37052,
-   "gzip": 5391
-  },
-  "data/detail-franklin-county.json": {
-   "raw": 1013,
-   "gzip": 311
-  },
-  "data/detail-george-county.json": {
-   "raw": 7383,
-   "gzip": 1232
-  },
-  "data/detail-greene-county.json": {
-   "raw": 1254,
-   "gzip": 427
-  },
-  "data/detail-grenada-county.json": {
-   "raw": 6726,
-   "gzip": 1261
-  },
-  "data/detail-hancock-county.json": {
-   "raw": 20732,
-   "gzip": 2996
-  },
-  "data/detail-harrison-county.json": {
-   "raw": 110251,
-   "gzip": 14725
-  },
-  "data/detail-hinds-county.json": {
-   "raw": 69609,
-   "gzip": 10306
-  },
-  "data/detail-holmes-county.json": {
-   "raw": 1914,
-   "gzip": 497
-  },
-  "data/detail-humphreys-county.json": {
-   "raw": 1329,
-   "gzip": 429
-  },
-  "data/detail-itawamba-county.json": {
-   "raw": 5292,
-   "gzip": 1045
-  },
-  "data/detail-jackson-county.json": {
-   "raw": 58740,
-   "gzip": 8226
-  },
-  "data/detail-jasper-county.json": {
-   "raw": 1359,
-   "gzip": 465
-  },
-  "data/detail-jefferson-county.json": {
-   "raw": 829,
-   "gzip": 286
-  },
-  "data/detail-jefferson-davis-county.json": {
-   "raw": 1259,
-   "gzip": 403
-  },
-  "data/detail-jones-county.json": {
-   "raw": 20079,
-   "gzip": 3044
-  },
-  "data/detail-lafayette-county.json": {
-   "raw": 28280,
-   "gzip": 4575
-  },
-  "data/detail-lamar-county.json": {
-   "raw": 27895,
-   "gzip": 4122
-  },
-  "data/detail-lauderdale-county.json": {
-   "raw": 24238,
-   "gzip": 3848
-  },
-  "data/detail-lawrence-county.json": {
-   "raw": 2386,
-   "gzip": 689
-  },
-  "data/detail-leake-county.json": {
-   "raw": 4683,
-   "gzip": 926
-  },
-  "data/detail-lee-county.json": {
-   "raw": 36959,
-   "gzip": 5609
-  },
-  "data/detail-leflore-county.json": {
-   "raw": 8056,
-   "gzip": 1396
-  },
-  "data/detail-lincoln-county.json": {
-   "raw": 10192,
-   "gzip": 1676
-  },
-  "data/detail-lowndes-county.json": {
-   "raw": 17083,
-   "gzip": 2836
-  },
-  "data/detail-madison-county.json": {
-   "raw": 51547,
-   "gzip": 7524
-  },
-  "data/detail-marion-county.json": {
-   "raw": 8792,
-   "gzip": 1441
-  },
-  "data/detail-marshall-county.json": {
-   "raw": 6051,
-   "gzip": 1245
-  },
-  "data/detail-monroe-county.json": {
-   "raw": 9571,
-   "gzip": 1604
-  },
-  "data/detail-montgomery-county.json": {
-   "raw": 2703,
-   "gzip": 668
-  },
-  "data/detail-neshoba-county.json": {
-   "raw": 7737,
-   "gzip": 1364
-  },
-  "data/detail-newton-county.json": {
-   "raw": 3650,
-   "gzip": 827
-  },
-  "data/detail-noxubee-county.json": {
-   "raw": 1447,
-   "gzip": 485
-  },
-  "data/detail-oktibbeha-county.json": {
-   "raw": 16170,
-   "gzip": 2847
-  },
-  "data/detail-panola-county.json": {
-   "raw": 8430,
-   "gzip": 1635
-  },
-  "data/detail-pearl-river-county.json": {
-   "raw": 17874,
-   "gzip": 2742
-  },
-  "data/detail-perry-county.json": {
-   "raw": 1909,
+   "raw": 1693,
    "gzip": 468
   },
-  "data/detail-pike-county.json": {
-   "raw": 13293,
-   "gzip": 2216
+  "data/detail-attala-county.json": {
+   "raw": 4933,
+   "gzip": 965
   },
-  "data/detail-pontotoc-county.json": {
-   "raw": 7425,
-   "gzip": 1305
+  "data/detail-benton-county.json": {
+   "raw": 670,
+   "gzip": 294
   },
-  "data/detail-prentiss-county.json": {
-   "raw": 6107,
-   "gzip": 1177
+  "data/detail-bolivar-county.json": {
+   "raw": 12468,
+   "gzip": 2162
   },
-  "data/detail-quitman-county.json": {
-   "raw": 1050,
-   "gzip": 347
+  "data/detail-calhoun-county.json": {
+   "raw": 2822,
+   "gzip": 657
   },
-  "data/detail-rankin-county.json": {
-   "raw": 58088,
-   "gzip": 8652
+  "data/detail-carroll-county.json": {
+   "raw": 645,
+   "gzip": 273
   },
-  "data/detail-scott-county.json": {
-   "raw": 6733,
-   "gzip": 1255
+  "data/detail-chickasaw-county.json": {
+   "raw": 4286,
+   "gzip": 892
   },
-  "data/detail-sharkey-county.json": {
-   "raw": 609,
-   "gzip": 260
-  },
-  "data/detail-simpson-county.json": {
-   "raw": 6335,
-   "gzip": 1290
-  },
-  "data/detail-smith-county.json": {
-   "raw": 1366,
+  "data/detail-choctaw-county.json": {
+   "raw": 1046,
    "gzip": 412
   },
+  "data/detail-claiborne-county.json": {
+   "raw": 1634,
+   "gzip": 515
+  },
+  "data/detail-clarke-county.json": {
+   "raw": 3143,
+   "gzip": 704
+  },
+  "data/detail-clay-county.json": {
+   "raw": 4844,
+   "gzip": 1182
+  },
+  "data/detail-coahoma-county.json": {
+   "raw": 6881,
+   "gzip": 1444
+  },
+  "data/detail-copiah-county.json": {
+   "raw": 9088,
+   "gzip": 1574
+  },
+  "data/detail-covington-county.json": {
+   "raw": 6571,
+   "gzip": 1143
+  },
+  "data/detail-desoto-county.json": {
+   "raw": 74814,
+   "gzip": 10883
+  },
+  "data/detail-forrest-county.json": {
+   "raw": 43772,
+   "gzip": 6153
+  },
+  "data/detail-franklin-county.json": {
+   "raw": 1237,
+   "gzip": 355
+  },
+  "data/detail-george-county.json": {
+   "raw": 8823,
+   "gzip": 1425
+  },
+  "data/detail-greene-county.json": {
+   "raw": 1478,
+   "gzip": 484
+  },
+  "data/detail-grenada-county.json": {
+   "raw": 7910,
+   "gzip": 1461
+  },
+  "data/detail-hancock-county.json": {
+   "raw": 24700,
+   "gzip": 3504
+  },
+  "data/detail-harrison-county.json": {
+   "raw": 130411,
+   "gzip": 16969
+  },
+  "data/detail-hinds-county.json": {
+   "raw": 81449,
+   "gzip": 11732
+  },
+  "data/detail-holmes-county.json": {
+   "raw": 2266,
+   "gzip": 572
+  },
+  "data/detail-humphreys-county.json": {
+   "raw": 1553,
+   "gzip": 491
+  },
+  "data/detail-itawamba-county.json": {
+   "raw": 6188,
+   "gzip": 1187
+  },
+  "data/detail-jackson-county.json": {
+   "raw": 69396,
+   "gzip": 9450
+  },
+  "data/detail-jasper-county.json": {
+   "raw": 1551,
+   "gzip": 515
+  },
+  "data/detail-jefferson-county.json": {
+   "raw": 989,
+   "gzip": 328
+  },
+  "data/detail-jefferson-davis-county.json": {
+   "raw": 1515,
+   "gzip": 469
+  },
+  "data/detail-jones-county.json": {
+   "raw": 23695,
+   "gzip": 3499
+  },
+  "data/detail-lafayette-county.json": {
+   "raw": 32952,
+   "gzip": 5197
+  },
+  "data/detail-lamar-county.json": {
+   "raw": 33047,
+   "gzip": 4710
+  },
+  "data/detail-lauderdale-county.json": {
+   "raw": 28238,
+   "gzip": 4397
+  },
+  "data/detail-lawrence-county.json": {
+   "raw": 2738,
+   "gzip": 761
+  },
+  "data/detail-leake-county.json": {
+   "raw": 5547,
+   "gzip": 1077
+  },
+  "data/detail-lee-county.json": {
+   "raw": 43199,
+   "gzip": 6379
+  },
+  "data/detail-leflore-county.json": {
+   "raw": 9400,
+   "gzip": 1584
+  },
+  "data/detail-lincoln-county.json": {
+   "raw": 12144,
+   "gzip": 1944
+  },
+  "data/detail-lowndes-county.json": {
+   "raw": 19995,
+   "gzip": 3234
+  },
+  "data/detail-madison-county.json": {
+   "raw": 60315,
+   "gzip": 8647
+  },
+  "data/detail-marion-county.json": {
+   "raw": 10520,
+   "gzip": 1675
+  },
+  "data/detail-marshall-county.json": {
+   "raw": 6947,
+   "gzip": 1409
+  },
+  "data/detail-monroe-county.json": {
+   "raw": 11235,
+   "gzip": 1835
+  },
+  "data/detail-montgomery-county.json": {
+   "raw": 3183,
+   "gzip": 759
+  },
+  "data/detail-neshoba-county.json": {
+   "raw": 8953,
+   "gzip": 1547
+  },
+  "data/detail-newton-county.json": {
+   "raw": 4258,
+   "gzip": 950
+  },
+  "data/detail-noxubee-county.json": {
+   "raw": 1639,
+   "gzip": 533
+  },
+  "data/detail-oktibbeha-county.json": {
+   "raw": 18794,
+   "gzip": 3212
+  },
+  "data/detail-panola-county.json": {
+   "raw": 9646,
+   "gzip": 1858
+  },
+  "data/detail-pearl-river-county.json": {
+   "raw": 21202,
+   "gzip": 3145
+  },
+  "data/detail-perry-county.json": {
+   "raw": 2293,
+   "gzip": 534
+  },
+  "data/detail-pike-county.json": {
+   "raw": 15757,
+   "gzip": 2537
+  },
+  "data/detail-pontotoc-county.json": {
+   "raw": 8737,
+   "gzip": 1521
+  },
+  "data/detail-prentiss-county.json": {
+   "raw": 7067,
+   "gzip": 1328
+  },
+  "data/detail-quitman-county.json": {
+   "raw": 1178,
+   "gzip": 399
+  },
+  "data/detail-rankin-county.json": {
+   "raw": 67592,
+   "gzip": 9889
+  },
+  "data/detail-scott-county.json": {
+   "raw": 7821,
+   "gzip": 1428
+  },
+  "data/detail-sharkey-county.json": {
+   "raw": 737,
+   "gzip": 305
+  },
+  "data/detail-simpson-county.json": {
+   "raw": 7263,
+   "gzip": 1437
+  },
+  "data/detail-smith-county.json": {
+   "raw": 1622,
+   "gzip": 472
+  },
   "data/detail-stone-county.json": {
-   "raw": 6555,
-   "gzip": 1215
+   "raw": 7803,
+   "gzip": 1400
   },
   "data/detail-sunflower-county.json": {
-   "raw": 5389,
-   "gzip": 1131
-  },
-  "data/detail-tallahatchie-county.json": {
-   "raw": 1667,
-   "gzip": 446
-  },
-  "data/detail-tate-county.json": {
-   "raw": 6467,
+   "raw": 6285,
    "gzip": 1272
   },
+  "data/detail-tallahatchie-county.json": {
+   "raw": 1955,
+   "gzip": 518
+  },
+  "data/detail-tate-county.json": {
+   "raw": 7459,
+   "gzip": 1448
+  },
   "data/detail-tippah-county.json": {
-   "raw": 5795,
-   "gzip": 1115
+   "raw": 6723,
+   "gzip": 1251
   },
   "data/detail-tishomingo-county.json": {
-   "raw": 5804,
-   "gzip": 1073
+   "raw": 6828,
+   "gzip": 1227
   },
   "data/detail-tunica-county.json": {
-   "raw": 4991,
-   "gzip": 1036
+   "raw": 5887,
+   "gzip": 1186
   },
   "data/detail-union-county.json": {
-   "raw": 8055,
-   "gzip": 1589
+   "raw": 9335,
+   "gzip": 1783
   },
   "data/detail-walthall-county.json": {
-   "raw": 3325,
-   "gzip": 683
+   "raw": 3965,
+   "gzip": 800
   },
   "data/detail-warren-county.json": {
-   "raw": 18315,
-   "gzip": 2812
+   "raw": 21675,
+   "gzip": 3245
   },
   "data/detail-washington-county.json": {
-   "raw": 11986,
-   "gzip": 2158
+   "raw": 14002,
+   "gzip": 2472
   },
   "data/detail-wayne-county.json": {
-   "raw": 5860,
-   "gzip": 1039
+   "raw": 7012,
+   "gzip": 1189
   },
   "data/detail-webster-county.json": {
-   "raw": 2599,
-   "gzip": 650
+   "raw": 3079,
+   "gzip": 726
   },
   "data/detail-wilkinson-county.json": {
-   "raw": 1519,
-   "gzip": 474
+   "raw": 1807,
+   "gzip": 526
   },
   "data/detail-winston-county.json": {
-   "raw": 3390,
-   "gzip": 723
+   "raw": 3934,
+   "gzip": 830
   },
   "data/detail-yalobusha-county.json": {
-   "raw": 3195,
-   "gzip": 784
+   "raw": 3739,
+   "gzip": 891
   },
   "data/detail-yazoo-county.json": {
-   "raw": 6611,
-   "gzip": 1160
+   "raw": 7859,
+   "gzip": 1358
   },
   "data/ids.json": {
    "raw": 95734,
-   "gzip": 55789
+   "gzip": 55790
   },
   "data/ms_shapes.json": {
    "raw": 68186,

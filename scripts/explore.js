@@ -302,7 +302,7 @@
     const list = ins ? SCORE_LIST[ins[2]] : null;
     if (ins && list) {
       return section("Health inspections", kv("Latest grade (official)", `${ins[0]} · ${fmtDate(ins[1])}`) + kv("Graded by", list[0])
-        + `<p class="ex-fine">MSDH's own grade for its latest inspection, as posted in the restaurant. ${GRADE_MEANING[ins[0]] || ""} MSDH: "Data are for informational purposes, not enforcement." An older grade may not reflect the place today.</p>`
+        + `<p class="ex-fine">MSDH's own grade for the latest inspection in our copy of its records${(META.through || {})[ins[2]] ? `, which runs through ${esc(fmtDate(META.through[ins[2]]))}` : ""}, as posted in the restaurant. ${GRADE_MEANING[ins[0]] || ""} MSDH: "Data are for informational purposes, not enforcement." An older grade may not reflect the place today.</p>`
         + `<p><a href="${list[1]}" rel="noopener" target="_blank">MSDH's food facility search</a></p>`);
     }
     return section("Health inspections", `<p class="ex-fine">The Mississippi State Department of Health inspects all food service in the state, but this place isn't matched to a grade in its records, so no grade is shown. This site computes no grade.</p>`
@@ -587,7 +587,7 @@
     if (PAGE_VER && typeof d.ver !== "string") throw new Error("core.json from before versioning");
     DV = typeof d.ver === "string" ? d.ver : "";
     GENERATED = d.generated; CAL = d.calibration || {}; SOURCES = d.srcs || []; DETAIL_FILES = d.dfiles || [];
-    META = { permits: d.permits_updated };
+    META = { permits: d.permits_updated, through: d.ins_through };
     const n = d.n, towns = new Map(), C = { ...d.cols };
     for (const [k, pairs] of Object.entries(d.sparse || {})) {   // mostly-empty columns arrive as [[index, value], ...]
       const col = new Array(n).fill(null);
